@@ -172,7 +172,7 @@ export default function TeamPage() {
       name: "Ashna Ondhia",
       position: "Finance Executive",
       background: "",
-      avatar: "",
+      avatar: "/team-avatars/2026/AshnaO.jpg",
     },
     {
       name: "Afrah Khan",
@@ -184,7 +184,7 @@ export default function TeamPage() {
 
   const operationsTeam = [
     {
-      name: "Justin Piper Merret",
+      name: "Justin Piper Merrett",
       position: "Internal Coordinator",
       background: "",
       avatar: "/team-avatars/2026/JustinPM.jpg",
