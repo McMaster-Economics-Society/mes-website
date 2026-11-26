@@ -13,7 +13,15 @@ const TeamMember = ({ name, position, background, avatar }) => (
           className={styles.avatar}
         />
       ) : (
-        <div className={styles.placeholderAvatar}></div>
+        // No photo yet: show their initials until a headshot/avatar is added
+        <div className={styles.initialsAvatar} aria-hidden="true">
+          {name
+            .split(" ")
+            .filter(Boolean)
+            .map((part) => part[0])
+            .filter((_, i, arr) => i === 0 || i === arr.length - 1)
+            .join("")}
+        </div>
       )}
     </div>
     <h3 className={styles.position}>{position}</h3>
@@ -42,65 +50,70 @@ export default function TeamPage() {
       avatar: "/team-avatars/LaraibS.jpg",
     },
     {
-      name: "Rebecca Adiyiah",
-      position: "VP of Communications",
-      background: "Honours Economics Co-op, Minor in Finance",
-      avatar: "/team-avatars/RebeccaA.jpg",
-    },
-    {
       name: "Izehinosen Iyamabo",
       position: "Co-president",
       background: "Honours Economics Co-op",
       avatar: "/team-avatars/IzzyI.jpg",
     },
     {
-      name: "Aliza Raza",
+      name: "Seoa Mo",
       position: "VP of Academics",
-      background: "Honours Economics, Minor in Business",
-      avatar: "/team-avatars/AlizaR.jpg",
+      background: "Honours Political Science, Minor in Economics",
+      avatar: "/team-avatars/2026/SeoaM.jpg",
+    },
+    {
+      name: "Sidra Anjum",
+      position: "VP of Communications",
+      background: "",
+      avatar: "/team-avatars/2026/SidraA.jpg",
+    },
+    {
+      name: "Chloe Wentzell",
+      position: "VP of Operations",
+      background: "Honours Economics Specialist, Minor in English & Cultural Studies",
+      avatar: "/team-avatars/2026/ChloeW.jpg",
     },
   ];
 
   const academicTeam = [
+    {
+      name: "Kolsen Shunk",
+      position: "Academic Executive",
+      background: "",
+      avatar: "/team-avatars/2026/KolsenS.jpg",
+    },
     {
       name: "Nathan Lahey",
       position: "Academic Executive",
       background: "Honours Economics",
       avatar: "/team-avatars/NathanL.jpg",
     },
-    {
-      name: "Seoa Mo",
-      position: "Academic Executive",
-      background: "Honours Political Science, Minor in Economics",
-      avatar: "/team-avatars/SeoaM.jpg",
-    },
   ];
 
   const marketingTeam = [
     {
-      name: "Ethan Edwards",
+      name: "Rebecca Adiyiah",
       position: "Director of Marketing",
-      background:
-        "Honours Economics Co-op, Minor in Finance & Political Science",
+      background: "Honours Economics Co-op, Minor in Finance",
+      avatar: "/team-avatars/RebeccaA.jpg",
+    },
+    {
+      name: "Ethan Edwards",
+      position: "Creative Director",
+      background: "Honours Economics Co-op, Minor in Finance & Political Science",
       avatar: "/team-avatars/EthanE.png",
     },
     {
-      name: "Marissa Manikavasagar",
+      name: "Alesha Shan",
       position: "Marketing Executive",
-      background: "Honours Economics Co-op, Minor in Finance",
-      avatar: "/team-avatars/MarissaM.jpg",
+      background: "",
+      avatar: "",
     },
     {
-      name: "Roland Lightbourn",
+      name: "Beny Fernando",
       position: "Marketing Executive",
-      background: "BA Economics, Minor in Business",
-      avatar: "/team-avatars/RolandL.jpg",
-    },
-    {
-      name: "Kunal Rai",
-      position: "Marketing Executive",
-      background: "Honours Economics Co-op",
-      avatar: "/team-avatars/KunalR.jpg",
+      background: "Honours Commerce",
+      avatar: "/team-avatars/2026/BenyF.jpg",
     },
     {
       name: "Krystal Bui",
@@ -115,93 +128,105 @@ export default function TeamPage() {
       avatar: "/team-avatars/ShafiA.jpg",
     },
     {
-      name: "Beny Fernando",
+      name: "Siham Hussein",
       position: "Marketing Executive",
       background: "Honours Commerce",
-      avatar: "/team-avatars/BenyF.png",
+      avatar: "/team-avatars/2026/SihamH.jpg",
     },
   ];
 
   const eventsTeam = [
     {
-      name: "Chloe Wentzell",
-      position: "Director of Events",
-      background: "Combined Honours Economics & English",
-      avatar: "/team-avatars/ChloeW.jpg",
-    },
-    {
       name: "Fola Olusanya",
-      position: "Events Executive",
+      position: "Director of Events",
       background: "Combined Honours Economics & Kinesiology",
       avatar: "/team-avatars/FolaO.jpg",
     },
     {
-      name: "Laiba Imtiaz",
+      name: "Chloe Blackburn",
       position: "Events Executive",
-      background: "Honours Economics",
-      avatar: "/team-avatars/LaibaI.png",
+      background: "",
+      avatar: "",
     },
     {
-      name: "Mayra Gupta",
+      name: "Kunal Rai",
       position: "Events Executive",
-      background: "Honours Commerce",
-      avatar: "/team-avatars/MayraG.jpg",
+      background: "Honours Economics Co-op",
+      avatar: "/team-avatars/2026/KunalR.jpg",
     },
     {
-      name: "Lavinia Banica",
+      name: "Raaghav Chawla",
       position: "Events Executive",
-      background: "Honours Commerce, Minor in Economics",
-      avatar: "/team-avatars/LaviniaB.jpg",
-    },
-  ];
-  const outreachTeam = [
-    {
-      name: "Winnie Tang",
-      position: "Director of Outreach & Partnerships",
-      background:
-        "Honours Economics Co-op, Environmental Sustainability Concurrent Certificate",
-      avatar: "/team-avatars/WinnieT.jpg",
+      background: "",
+      avatar: "/team-avatars/2026/RaaghavC.jpg",
     },
   ];
   const financeTeam = [
     {
-      name: "Eden Andoni",
-      position: "Director of Finance",
-      background: "BA Economics II",
-      avatar: "/team-avatars/EdenA.jpg",
-    },
-    {
       name: "Chizam Nkechika",
-      position: "Finance Executive",
+      position: "Director of Finance",
       background: "Honours Economics Specialist",
-      avatar: "/team-avatars/ChizamN.jpg",
+      avatar: "/team-avatars/2026/ChizamN.jpg",
     },
     {
-      name: "Myles Whale",
+      name: "Ashna Ondhia",
       position: "Finance Executive",
-      background: "Honours Commerce with Internship",
-      avatar: "/team-avatars/MylesW.jpg",
+      background: "",
+      avatar: "",
+    },
+    {
+      name: "Afrah Khan",
+      position: "Finance Executive",
+      background: "Honours Economics Co-op",
+      avatar: "/team-avatars/2026/AfrahK.jpg",
+    },
+  ];
+
+  const operationsTeam = [
+    {
+      name: "Justin Piper Merret",
+      position: "Internal Coordinator",
+      background: "",
+      avatar: "",
+    },
+    {
+      name: "Ali Fadoo",
+      position: "Web Developer",
+      background: "Honours Economics & Computer Science",
+      avatar: "/team-avatars/2026/AliF.jpg",
     },
   ];
 
   const otherTeam = [
     {
-      name: "Afrah Khan",
-      position: "Internal Coordinator",
-      background: "Honors Economics Co-op",
-      avatar: "/team-avatars/AfrahK.jpg",
+      name: "Derek Tat",
+      position: "First Year Representative",
+      background: "",
+      avatar: "/team-avatars/2026/DerekT.jpg",
     },
     {
-      name: "Siham Hussein",
+      name: "Bhumika Sharma",
       position: "First Year Representative",
-      background: "Honours Commerce",
-      avatar: "/team-avatars/SihamH.png",
+      background: "",
+      avatar: "",
     },
     {
-      name: "Adam Veall",
+      name: "Charlotte Park",
       position: "First Year Representative",
-      background: "Honours Economics",
-      avatar: "/team-avatars/AdamV.png",
+      background: "",
+      avatar: "/team-avatars/2026/CharlotteP.jpg",
+    },
+    {
+      name: "Duaa Disi",
+      position: "First Year Representative",
+      background: "",
+      avatar: "/team-avatars/2026/DuaaD.jpg",
+    },
+    {
+      name: "Jason Krone",
+      position: "First Year Representative",
+      background: "",
+      avatar: "",
     },
   ];
 
@@ -211,73 +236,73 @@ export default function TeamPage() {
       name: "Giulia Bernardini",
       position: "Co-Editor-in-Chief",
       background: "Honours Economics Specialist",
-      avatar: "/team-avatars/rational-choice/GiuliaB.jpg",
+      avatar: "/team-avatars/rational-choice/GiuliaB-v2.jpg",
     },
     {
       name: "Maddie Taylor",
       position: "Co-Editor-in-Chief",
       background: "Honours Economics & Political Science",
-      avatar: "/team-avatars/rational-choice/MaddieT.jpg",
+      avatar: "/team-avatars/rational-choice/MaddieT-v2.jpg",
     },
     {
       name: "Chloe Wentzell",
       position: "Creative Director",
       background: "Honours Economics Specialist, Minor in English & Cultural Studies",
-      avatar: "/team-avatars/rational-choice/ChloeW-trc.jpg",
+      avatar: "/team-avatars/rational-choice/ChloeW-trc-v2.jpg",
     },
     {
       name: "Fatima Naqvi",
       position: "Director of Editing",
       background: "Political Science, Second Degree",
-      avatar: "/team-avatars/rational-choice/FatimaN.jpg",
+      avatar: "/team-avatars/rational-choice/FatimaN-v2.jpg",
     },
     {
       name: "Laiba Imtiaz",
       position: "Writer",
       background: "Honours Economics",
-      avatar: "/team-avatars/rational-choice/LaibaI-trc.jpg",
+      avatar: "/team-avatars/rational-choice/LaibaI-trc-v2.jpg",
     },
     {
       name: "Ria Prinson",
       position: "Writer",
       background: "Integrated Business & Humanities",
-      avatar: "/team-avatars/rational-choice/RiaP.jpg",
+      avatar: "/team-avatars/rational-choice/RiaP-v2.jpg",
     },
     {
       name: "Alisha Jafri",
       position: "Outreach Coordinator",
       background: "Integrated Business & Humanities",
-      avatar: "/team-avatars/rational-choice/AlishaJ.jpg",
+      avatar: "/team-avatars/rational-choice/AlishaJ-v2.jpg",
     },
     {
       name: "Logan Rae",
       position: "Editor",
       background: "History & English",
-      avatar: "/team-avatars/rational-choice/LoganR.jpg",
+      avatar: "/team-avatars/rational-choice/LoganR-v2.jpg",
     },
     {
       name: "Zahra Karani",
       position: "Layout Designer",
       background: "Economics",
-      avatar: "/team-avatars/rational-choice/ZahraK.jpg",
+      avatar: "/team-avatars/rational-choice/ZahraK-v2.jpg",
     },
     {
       name: "Gargi Moghe",
       position: "Layout Designer",
       background: "Honours Economics Co-op",
-      avatar: "/team-avatars/rational-choice/GargiM.jpg",
+      avatar: "/team-avatars/rational-choice/GargiM-v2.jpg",
     },
     {
       name: "Niki Davaran",
       position: "First-Year Rep",
       background: "Social Science",
-      avatar: "/team-avatars/rational-choice/NikiD.jpg",
+      avatar: "/team-avatars/rational-choice/NikiD-v2.jpg",
     },
     {
       name: "Sophia Peters",
       position: "First-Year Rep",
       background: "Business",
-      avatar: "/team-avatars/rational-choice/SophiaP.jpg",
+      avatar: "/team-avatars/rational-choice/SophiaP-v2.jpg",
     },
   ];
 
@@ -306,10 +331,10 @@ export default function TeamPage() {
             members={executiveLeadership}
           />
           <TeamSection title="Marketing Team" members={marketingTeam} />
-          <TeamSection title="Outreach Team" members={outreachTeam} />
           <TeamSection title="Events Team" members={eventsTeam} />
           <TeamSection title="Academic Team" members={academicTeam} />
           <TeamSection title="Finance Team" members={financeTeam} />
+          <TeamSection title="Communications Team" members={operationsTeam} />
           <TeamSection title="The Rational Choice Team" members={magazineTeam} />
           <TeamSection title="First Year Reps" members={otherTeam} />
         </div>
