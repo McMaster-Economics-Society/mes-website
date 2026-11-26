@@ -187,7 +187,7 @@ export default function TeamPage() {
       name: "Justin Piper Merret",
       position: "Internal Coordinator",
       background: "",
-      avatar: "",
+      avatar: "/team-avatars/2026/JustinPM.jpg",
     },
     {
       name: "Ali Fadoo",
