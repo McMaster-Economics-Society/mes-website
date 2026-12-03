@@ -226,7 +226,71 @@ export default function TeamPage() {
       name: "Jason Krone",
       position: "First Year Representative",
       background: "Social Science",
-      avatar: "",
+      avatar: "/team-avatars/2026/JasonK.jpg",
+    },
+  ];
+
+  // The Applied Pod team (podcast)
+  const appliedPodTeam = [
+    {
+      name: "Seoa Mo",
+      position: "Podcast Lead",
+      background: "Honours Political Science, Minor in Economics",
+      avatar: "/team-avatars/2026/SeoaM.jpg",
+    },
+    {
+      name: "Simon Richer",
+      position: "Communications & Outreach Director",
+      background: "",
+      avatar: "/team-avatars/applied-pod/SimonR.jpg",
+    },
+    {
+      name: "Afra Khan",
+      position: "Marketing Director",
+      background: "",
+      avatar: "/team-avatars/applied-pod/AfraK.jpg",
+    },
+    {
+      name: "Ilham Alabi",
+      position: "Content & Research Executive",
+      background: "",
+      avatar: "/team-avatars/applied-pod/IlhamA.jpg",
+    },
+    {
+      name: "Myeisha Kotea",
+      position: "Content & Research Executive",
+      background: "",
+      avatar: "/team-avatars/applied-pod/MyeishaK.jpg",
+    },
+    {
+      name: "Kai Thoma",
+      position: "Content & Research Executive",
+      background: "",
+      avatar: "/team-avatars/applied-pod/KaiT.jpg",
+    },
+    {
+      name: "Khushi Bhardwaj",
+      position: "Communications & Outreach Executive",
+      background: "",
+      avatar: "/team-avatars/applied-pod/KhushiB.jpg",
+    },
+    {
+      name: "Danya Hakeem",
+      position: "Communications & Outreach Executive",
+      background: "",
+      avatar: "/team-avatars/applied-pod/DanyaH.jpg",
+    },
+    {
+      name: "Anoushka Anil",
+      position: "Marketing Executive",
+      background: "",
+      avatar: "/team-avatars/applied-pod/AnoushkaA.jpg",
+    },
+    {
+      name: "Ayaan Siddiqui",
+      position: "Marketing Executive",
+      background: "",
+      avatar: "/team-avatars/applied-pod/AyaanS.jpg",
     },
   ];
 
@@ -336,6 +400,7 @@ export default function TeamPage() {
           <TeamSection title="Finance Team" members={financeTeam} />
           <TeamSection title="Communications Team" members={operationsTeam} />
           <TeamSection title="The Rational Choice Team" members={magazineTeam} />
+          <TeamSection title="The Applied Pod Team" members={appliedPodTeam} />
           <TeamSection title="First Year Reps" members={otherTeam} />
         </div>
       </div>
