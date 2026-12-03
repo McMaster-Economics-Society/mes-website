@@ -64,7 +64,7 @@ export default function TeamPage() {
     {
       name: "Sidra Anjum",
       position: "VP of Communications",
-      background: "",
+      background: "Honours Economics & Environment and Society, Minor in Finance",
       avatar: "/team-avatars/2026/SidraA.jpg",
     },
     {
@@ -79,7 +79,7 @@ export default function TeamPage() {
     {
       name: "Kolsen Shunk",
       position: "Academic Executive",
-      background: "",
+      background: "Honours Economics",
       avatar: "/team-avatars/2026/KolsenS.jpg",
     },
     {
@@ -106,13 +106,13 @@ export default function TeamPage() {
     {
       name: "Alesha Shan",
       position: "Marketing Executive",
-      background: "",
-      avatar: "",
+      background: "Honours Economics",
+      avatar: "/team-avatars/2026/AleshaS.jpg",
     },
     {
       name: "Beny Fernando",
       position: "Marketing Executive",
-      background: "Honours Commerce",
+      background: "Honours Commerce, Finance",
       avatar: "/team-avatars/2026/BenyF.jpg",
     },
     {
@@ -124,13 +124,13 @@ export default function TeamPage() {
     {
       name: "Mohammad Shafi Asif",
       position: "Marketing Executive",
-      background: "Honours Commerce",
+      background: "Commerce",
       avatar: "/team-avatars/ShafiA.jpg",
     },
     {
       name: "Siham Hussein",
       position: "Marketing Executive",
-      background: "Honours Commerce",
+      background: "Honours Commerce Co-op",
       avatar: "/team-avatars/2026/SihamH.jpg",
     },
   ];
@@ -145,8 +145,8 @@ export default function TeamPage() {
     {
       name: "Chloe Blackburn",
       position: "Events Executive",
-      background: "",
-      avatar: "",
+      background: "Economics and Leadership & Civic Studies, Double Major",
+      avatar: "/team-avatars/2026/ChloeB.jpg",
     },
     {
       name: "Kunal Rai",
@@ -157,7 +157,7 @@ export default function TeamPage() {
     {
       name: "Raaghav Chawla",
       position: "Events Executive",
-      background: "",
+      background: "Arts & Science",
       avatar: "/team-avatars/2026/RaaghavC.jpg",
     },
   ];
@@ -165,7 +165,7 @@ export default function TeamPage() {
     {
       name: "Chizam Nkechika",
       position: "Director of Finance",
-      background: "Honours Economics Specialist",
+      background: "Honours Economics",
       avatar: "/team-avatars/2026/ChizamN.jpg",
     },
     {
@@ -186,7 +186,7 @@ export default function TeamPage() {
     {
       name: "Justin Piper Merrett",
       position: "Internal Coordinator",
-      background: "",
+      background: "Honours Economics",
       avatar: "/team-avatars/2026/JustinPM.jpg",
     },
     {
@@ -201,31 +201,31 @@ export default function TeamPage() {
     {
       name: "Derek Tat",
       position: "First Year Representative",
-      background: "",
+      background: "Honours Economics",
       avatar: "/team-avatars/2026/DerekT.jpg",
     },
     {
       name: "Bhumika Sharma",
       position: "First Year Representative",
-      background: "",
-      avatar: "",
+      background: "Social Science",
+      avatar: "/team-avatars/2026/BhumikaS.jpg",
     },
     {
       name: "Charlotte Park",
       position: "First Year Representative",
-      background: "",
+      background: "Social Science",
       avatar: "/team-avatars/2026/CharlotteP.jpg",
     },
     {
       name: "Duaa Disi",
       position: "First Year Representative",
-      background: "",
+      background: "Economics",
       avatar: "/team-avatars/2026/DuaaD.jpg",
     },
     {
       name: "Jason Krone",
       position: "First Year Representative",
-      background: "",
+      background: "Social Science",
       avatar: "",
     },
   ];
