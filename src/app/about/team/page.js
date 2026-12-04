@@ -171,7 +171,7 @@ export default function TeamPage() {
     {
       name: "Ashna Ondhia",
       position: "Finance Executive",
-      background: "",
+      background: "Honours Commerce Co-op",
       avatar: "/team-avatars/2026/AshnaO.jpg",
     },
     {
@@ -241,37 +241,37 @@ export default function TeamPage() {
     {
       name: "Simon Richer",
       position: "Communications & Outreach Director",
-      background: "",
+      background: "Honours Economics",
       avatar: "/team-avatars/applied-pod/SimonR.jpg",
     },
     {
       name: "Afra Khan",
       position: "Marketing Director",
-      background: "",
+      background: "Honours Economics Specialist, Minor in Business",
       avatar: "/team-avatars/applied-pod/AfraK.jpg",
     },
     {
       name: "Ilham Alabi",
       position: "Content & Research Executive",
-      background: "",
+      background: "Honours Economics & Mathematics",
       avatar: "/team-avatars/applied-pod/IlhamA.jpg",
     },
     {
       name: "Myeisha Kotea",
       position: "Content & Research Executive",
-      background: "",
+      background: "Honours Economics, Minor in Accounting & Financial Management",
       avatar: "/team-avatars/applied-pod/MyeishaK.jpg",
     },
     {
       name: "Kai Thoma",
       position: "Content & Research Executive",
-      background: "",
+      background: "Commerce, Finance Specialization, Co-op",
       avatar: "/team-avatars/applied-pod/KaiT.jpg",
     },
     {
       name: "Khushi Bhardwaj",
       position: "Communications & Outreach Executive",
-      background: "",
+      background: "Honours Economics Co-op",
       avatar: "/team-avatars/applied-pod/KhushiB.jpg",
     },
     {
@@ -283,13 +283,13 @@ export default function TeamPage() {
     {
       name: "Anoushka Anil",
       position: "Marketing Executive",
-      background: "",
+      background: "Honours Business, Minor in Communications",
       avatar: "/team-avatars/applied-pod/AnoushkaA.jpg",
     },
     {
       name: "Ayaan Siddiqui",
       position: "Marketing Executive",
-      background: "",
+      background: "Economics Co-op",
       avatar: "/team-avatars/applied-pod/AyaanS.jpg",
     },
   ];
